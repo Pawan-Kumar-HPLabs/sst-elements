@@ -34,6 +34,7 @@
 #define enQ_swap shmem().swap
 #define enQ_cswap shmem().cswap
 #define enQ_quiet shmem().quiet
+#define enQ_fence shmem().fence
 #define enQ_wait shmem().wait
 #define enQ_wait_until shmem().wait_until
 

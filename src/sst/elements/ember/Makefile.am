@@ -253,6 +253,8 @@ libember_la_SOURCES = \
 	shmem/motifs/emberShmemFAM_Gatherv.h \
 	shmem/motifs/emberShmemFAM_AtomicInc.h \
 	shmem/motifs/emberShmemFAM_Cswap.h \
+	shmem/motifs/emberShmemSiriusTrace.h \
+	shmem/motifs/emberShmemSiriusTrace.cc \
 	libs/networkIOEvents/emberNetworkIOEvent.h \
 	libs/networkIOEvents/emberNetworkIOReadEvent.h \
 	libs/networkIOEvents/emberNetworkIOWriteEvent.h \
@@ -262,6 +264,7 @@ libember_la_SOURCES = \
 	networkIO/motifs/emberTestNetworkIO.h \
 	networkIO/motifs/emberTestNetworkIO.cc \
 	sirius/include/sirius/siriusglobals.h \
+	sirius/include/sirius/shmem_trace_globals.h \
 	pyember.py
 
 
@@ -298,6 +301,7 @@ EXTRA_DIST = \
 	test/paramUtils.py \
 	test/Tester.py \
 	test/defaultSim.py \
+	test/shmemSiriusTraceSim.py \
 	test/defaultParams.py \
 	test/chamaOpenIBParams.py \
 	test/chamaPSMParams.py \
